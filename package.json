@@ -288,7 +288,7 @@
         "test": "node ./out/test/runTest.js"
     },
     "dependencies": {
-        "glob": "^7.1.4"
+        "glob": "^14.0.6"
     },
     "devDependencies": {
         "@types/glob": "^7.1.1",
